@@ -2,12 +2,12 @@
   "1": {
     "company_id": 1,
     "company_name": "浙江大庄实业集团有限公司",
-    "collected_at": "2026-12-20T16:42:17.106797",
+    "collected_at": "2026-12-21T20:42:52.312648",
     "updates": [
       {
         "title": "官网 https://www.dassochina.com 为JS动态渲染，需人工查看",
         "url": "https://www.dassochina.com",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "source": "官网",
         "source_label": "官网",
         "summary": "JS动态渲染网站，无法自动提取文章列表"
@@ -18,12 +18,12 @@
   "2": {
     "company_id": 2,
     "company_name": "浙江新海业竹科技有限公司",
-    "collected_at": "2026-12-20T16:42:18.025822",
+    "collected_at": "2026-12-21T20:42:53.305473",
     "updates": [
       {
         "title": "官网 http://www.feishibamboo.cn 当前无法访问",
         "url": "http://www.feishibamboo.cn",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "source": "官网",
         "source_label": "官网",
         "summary": "网站不可达或超时"
@@ -34,12 +34,12 @@
   "3": {
     "company_id": 3,
     "company_name": "福建省庄禾竹业科技有限公司",
-    "collected_at": "2026-12-20T16:42:19.060489",
+    "collected_at": "2026-12-21T20:42:54.429735",
     "updates": [
       {
         "title": "官网 http://www.zhuart.net 当前无法访问",
         "url": "http://www.zhuart.net",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "source": "官网",
         "source_label": "官网",
         "summary": "网站不可达或超时"
@@ -50,12 +50,12 @@
   "6": {
     "company_id": 6,
     "company_name": "桂东众意竹木开发有限公司",
-    "collected_at": "2026-12-20T16:42:36.122428",
+    "collected_at": "2026-12-21T20:43:14.362339",
     "updates": [
       {
         "title": "官网 http://zhongyizhumu.cn 当前无法访问",
         "url": "http://zhongyizhumu.cn",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "source": "官网",
         "source_label": "官网",
         "summary": "网站不可达或超时"
@@ -66,26 +66,26 @@
   "7": {
     "company_id": 7,
     "company_name": "福建省有竹科技有限公司",
-    "collected_at": "2026-12-20T16:42:41.381909",
+    "collected_at": "2026-12-21T20:43:18.588543",
     "updates": [
       {
-        "title": " ææ±å¸äººæ°æ³é¢å ³äºææ±å¸éå­éé¹å¤´æä½å® æ¿å°äº§åå®¤å é¨åå®¶å ·å®¶çµï¼ç¬¬äºæ¬¡æåï¼çå ¬å2026-12-20 23:30:35",
+        "title": " ææ±å¸äººæ°æ³é¢å ³äºææ±å¸éå­éé¹å¤´æä½å® æ¿å°äº§åå®¤å é¨åå®¶å ·å®¶çµï¼ç¬¬äºæ¬¡æåï¼çå ¬å2026-12-22 03:30:15",
         "url": "http://www.voyabamboo.com/news/181696.html",
-        "date": "2026-12-20",
+        "date": "2026-12-22",
         "source": "官网",
         "source_label": "官网"
       },
       {
-        "title": " éåºå¸æ±æ´¥åºäººæ°æ³é¢å ³äºéåºå¸æ±æ´¥åºå æ±è¡éæ»¨æ±è·¯31å¹¢261å·åå®¤å å¯ç§»å¨å®¶å ·å®¶çµï¼ååï¼çå ¬å2026-12-20 23:30:35",
+        "title": " éåºå¸æ±æ´¥åºäººæ°æ³é¢å ³äºéåºå¸æ±æ´¥åºå æ±è¡éæ»¨æ±è·¯31å¹¢261å·åå®¤å å¯ç§»å¨å®¶å ·å®¶çµï¼ååï¼çå ¬å2026-12-22 03:30:15",
         "url": "http://www.voyabamboo.com/news/181695.html",
-        "date": "2026-12-20",
+        "date": "2026-12-22",
         "source": "官网",
         "source_label": "官网"
       },
       {
-        "title": " éåºå¸åç¢åºäººæ°æ³é¢å ³äºéåºå¸åç¢åºåçè·¯175å·10-12æ¿å±åå®¤å é¨åå®¶å ·å®¶çµï¼ååï¼çå ¬å2026-12-20 23:30:35",
+        "title": " éåºå¸åç¢åºäººæ°æ³é¢å ³äºéåºå¸åç¢åºåçè·¯175å·10-12æ¿å±åå®¤å é¨åå®¶å ·å®¶çµï¼ååï¼çå ¬å2026-12-22 03:30:15",
         "url": "http://www.voyabamboo.com/news/181694.html",
-        "date": "2026-12-20",
+        "date": "2026-12-22",
         "source": "官网",
         "source_label": "官网"
       }
@@ -95,12 +95,12 @@
   "8": {
     "company_id": 8,
     "company_name": "福建吉兴竹业有限公司",
-    "collected_at": "2026-12-20T16:42:42.434433",
+    "collected_at": "2026-12-21T20:43:19.596685",
     "updates": [
       {
         "title": "官网 http://www.fjjxbamboo.com 当前无法访问",
         "url": "http://www.fjjxbamboo.com",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "source": "官网",
         "source_label": "官网",
         "summary": "网站不可达或超时"
@@ -111,12 +111,12 @@
   "11": {
     "company_id": 11,
     "company_name": "连城县竹匠新材料有限公司",
-    "collected_at": "2026-12-20T16:42:58.474304",
+    "collected_at": "2026-12-21T20:43:35.225023",
     "updates": [
       {
         "title": "官网 http://www.fjlczj.com 当前无法访问",
         "url": "http://www.fjlczj.com",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "source": "官网",
         "source_label": "官网",
         "summary": "网站不可达或超时"
@@ -124,31 +124,15 @@
     ],
     "total": 1
   },
-  "12": {
-    "company_id": 12,
-    "company_name": "江西吉中竹业有限公司",
-    "collected_at": "2026-12-20T16:43:07.856550",
-    "updates": [
-      {
-        "title": "官网 http://www.jizhongzy.com 为JS动态渲染，需人工查看",
-        "url": "http://www.jizhongzy.com",
-        "date": "2026-12-20",
-        "source": "官网",
-        "source_label": "官网",
-        "summary": "JS动态渲染网站，无法自动提取文章列表"
-      }
-    ],
-    "total": 1
-  },
   "13": {
     "company_id": 13,
     "company_name": "安徽尧龙竹木制品有限公司",
-    "collected_at": "2026-12-20T16:43:19.313004",
+    "collected_at": "2026-12-21T20:44:05.880984",
     "updates": [
       {
         "title": "官网 http://www.ylzmzp.cn 当前无法访问",
         "url": "http://www.ylzmzp.cn",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "source": "官网",
         "source_label": "官网",
         "summary": "网站不可达或超时"
@@ -159,12 +143,12 @@
   "14": {
     "company_id": 14,
     "company_name": "安徽竹迹新材料科技有限公司",
-    "collected_at": "2026-12-20T16:43:20.163282",
+    "collected_at": "2026-12-21T20:44:06.819520",
     "updates": [
       {
         "title": "官网 http://www.ahzhuji.com 当前无法访问",
         "url": "http://www.ahzhuji.com",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "source": "官网",
         "source_label": "官网",
         "summary": "网站不可达或超时"
@@ -175,12 +159,12 @@
   "15": {
     "company_id": 15,
     "company_name": "四川华盛竹业有限责任公司",
-    "collected_at": "2026-12-20T16:43:20.938210",
+    "collected_at": "2026-12-21T20:44:07.564967",
     "updates": [
       {
         "title": "官网 http://www.bamboo-based.com 当前无法访问",
         "url": "http://www.bamboo-based.com",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "source": "官网",
         "source_label": "官网",
         "summary": "网站不可达或超时"
@@ -191,12 +175,12 @@
   "18": {
     "company_id": 18,
     "company_name": "洪雅竹元科技有限公司",
-    "collected_at": "2026-12-20T16:43:35.396592",
+    "collected_at": "2026-12-21T20:44:23.799688",
     "updates": [
       {
         "title": "官网 http://www.bambooera.com 当前无法访问",
         "url": "http://www.bambooera.com",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "source": "官网",
         "source_label": "官网",
         "summary": "网站不可达或超时"
@@ -207,12 +191,12 @@
   "19": {
     "company_id": 19,
     "company_name": "江西南丰振宇实业集团有限公司",
-    "collected_at": "2026-12-20T16:43:36.681782",
+    "collected_at": "2026-12-21T20:44:25.283683",
     "updates": [
       {
         "title": "官网 https://www.zhenyugroup.com 当前无法访问",
         "url": "https://www.zhenyugroup.com",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "source": "官网",
         "source_label": "官网",
         "summary": "网站不可达或超时"
@@ -223,12 +207,12 @@
   "21": {
     "company_id": 21,
     "company_name": "福建华宇集团有限公司",
-    "collected_at": "2026-12-20T16:43:47.750462",
+    "collected_at": "2026-12-21T20:44:37.472382",
     "updates": [
       {
         "title": "官网 http://www.huayufloors.com 为JS动态渲染，需人工查看",
         "url": "http://www.huayufloors.com",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "source": "官网",
         "source_label": "官网",
         "summary": "JS动态渲染网站，无法自动提取文章列表"
@@ -239,12 +223,12 @@
   "23": {
     "company_id": 23,
     "company_name": "广州齐馨竹业有限公司",
-    "collected_at": "2026-12-20T16:44:28.830684",
+    "collected_at": "2026-12-21T20:45:23.336348",
     "updates": [
       {
         "title": "官网 http://www.qixbamboo.com 当前无法访问",
         "url": "http://www.qixbamboo.com",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "source": "官网",
         "source_label": "官网",
         "summary": "网站不可达或超时"
@@ -255,12 +239,12 @@
   "27": {
     "company_id": 27,
     "company_name": "四川达庄竹业有限公司",
-    "collected_at": "2026-12-20T16:44:43.696658",
+    "collected_at": "2026-12-21T20:45:41.915759",
     "updates": [
       {
         "title": "官网 http://www.scdzdb.com 当前无法访问",
         "url": "http://www.scdzdb.com",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "source": "官网",
         "source_label": "官网",
         "summary": "网站不可达或超时"
@@ -271,12 +255,12 @@
   "28": {
     "company_id": 28,
     "company_name": "福建金骆驼实业有限公司",
-    "collected_at": "2026-12-20T16:44:44.228519",
+    "collected_at": "2026-12-21T20:45:42.497543",
     "updates": [
       {
         "title": "官网 http://www.jltshiye.com 当前无法访问",
         "url": "http://www.jltshiye.com",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "source": "官网",
         "source_label": "官网",
         "summary": "网站不可达或超时"
@@ -287,12 +271,12 @@
   "29": {
     "company_id": 29,
     "company_name": "福建绿筠竹业有限公司",
-    "collected_at": "2026-12-20T16:44:45.221807",
+    "collected_at": "2026-12-21T20:45:43.488897",
     "updates": [
       {
         "title": "官网 http://www.fjljbamboo.com 当前无法访问",
         "url": "http://www.fjljbamboo.com",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "source": "官网",
         "source_label": "官网",
         "summary": "网站不可达或超时"
@@ -303,12 +287,12 @@
   "30": {
     "company_id": 30,
     "company_name": "江西省崇义华森竹业有限公司",
-    "collected_at": "2026-12-20T16:44:46.130285",
+    "collected_at": "2026-12-21T20:45:44.901344",
     "updates": [
       {
         "title": "官网 http://www.jxshszy.com 当前无法访问",
         "url": "http://www.jxshszy.com",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "source": "官网",
         "source_label": "官网",
         "summary": "网站不可达或超时"
@@ -319,12 +303,12 @@
   "36": {
     "company_id": 36,
     "company_name": "龙游安迪竹制品有限公司",
-    "collected_at": "2026-12-20T16:45:21.344876",
+    "collected_at": "2026-12-21T20:46:19.250465",
     "updates": [
       {
         "title": "官网 http://www.andybamboo.com 当前无法访问",
         "url": "http://www.andybamboo.com",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "source": "官网",
         "source_label": "官网",
         "summary": "网站不可达或超时"
@@ -335,12 +319,12 @@
   "38": {
     "company_id": 38,
     "company_name": "江西金凤竹业有限公司",
-    "collected_at": "2026-12-20T16:45:30.001947",
+    "collected_at": "2026-12-21T20:46:30.745926",
     "updates": [
       {
         "title": "官网 http://www.jxjfzy.com 当前无法访问",
         "url": "http://www.jxjfzy.com",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "source": "官网",
         "source_label": "官网",
         "summary": "网站不可达或超时"
@@ -351,12 +335,12 @@
   "39": {
     "company_id": 39,
     "company_name": "江西神农地板有限公司",
-    "collected_at": "2026-12-20T16:45:32.314903",
+    "collected_at": "2026-12-21T20:46:31.422099",
     "updates": [
       {
         "title": "官网 http://www.jxsndb.com 当前无法访问",
         "url": "http://www.jxsndb.com",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "source": "官网",
         "source_label": "官网",
         "summary": "网站不可达或超时"
@@ -364,56 +348,55 @@
     ],
     "total": 1
   },
-  "site_11": {
-    "company_id": 11,
-    "company_name": "连城县竹匠新材料有限公司",
+  "site_15": {
+    "company_id": 15,
+    "company_name": "四川华盛竹业有限责任公司",
     "website_status": {
-      "url": "http://www.fjlczj.com/",
-      "accessible": false,
-      "status": "unknown",
-      "error": "Response ended prematurely"
+      "url": "http://www.bamboo-based.com/",
+      "accessible": true,
+      "status": 404
     }
   },
-  "site_12": {
-    "company_id": 12,
-    "company_name": "江西吉中竹业有限公司",
+  "site_16": {
+    "company_id": 16,
+    "company_name": "安吉天鹏竹木地板有限公司",
     "website_status": {
-      "url": "http://www.jizhongzy.com/",
+      "url": "http://www.tianpengfloor.com/",
       "accessible": true,
       "status": 200,
-      "title": "å¾æ±æ­ï¼ç½ç«ææ¶æ æ³è®¿é®ï¼"
+      "title": "安吉天鹏竹木业有限公司"
     }
   },
-  "site_40": {
-    "company_id": 40,
-    "company_name": "福建熊宝科技有限公司",
+  "site_17": {
+    "company_id": 17,
+    "company_name": "宣城宏宇竹业有限公司",
     "website_status": {
-      "url": "http://www.fujianxiongbao.com/",
+      "url": "http://www.homeyoun.com/",
       "accessible": true,
       "status": 200,
-      "title": "福建熊宝科技有限公司 - 户外重竹地板_户外竹墙板_马厩板厂家"
+      "title": "竹木地板_竹护栏_竹木屋_重组竹厂家_宣城宏宇户外竹地板厂家"
     }
   },
-  "site_13": {
-    "company_id": 13,
-    "company_name": "安徽尧龙竹木制品有限公司",
+  "site_18": {
+    "company_id": 18,
+    "company_name": "洪雅竹元科技有限公司",
     "website_status": {
-      "url": "http://www.ylzmzp.cn/",
+      "url": "http://www.bambooera.com/",
       "accessible": false,
       "status": "unknown",
-      "error": "HTTPConnectionPool(host='www.ylzmzp.cn', port=80): Max retries exceeded with url: / (Caused by NewCo"
+      "error": "HTTPConnectionPool(host='www.bambooera.com', port=80): Max retries exceeded with url: / (Caused by N"
     }
   },
-  "site_14": {
-    "company_id": 14,
-    "company_name": "安徽竹迹新材料科技有限公司",
+  "site_19": {
+    "company_id": 19,
+    "company_name": "江西南丰振宇实业集团有限公司",
     "website_status": {
-      "url": "http://www.ahzhuji.com/",
+      "url": "https://www.zhenyugroup.com/",
       "accessible": false,
       "status": "unknown",
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "error": "HTTPSConnectionPool(host='www.zhenyugroup.com', port=443): Max retries exceeded with url: / (Caused "
     }
   },
-  "total_updates": 24,
-  "collected_at": "2026-12-20T16:45:59.911225"
+  "total_updates": 23,
+  "collected_at": "2026-12-21T20:47:11.907970"
 }
